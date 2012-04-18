@@ -2,7 +2,7 @@ This is a short overview of how to use signature-based Gröbner basis algorithms
 
 In this fork of Singular's master repository we have implemented 4 very efficient signature-based Gröbner basis algorithms. Those are all found in one branch, namely 'sba': All those variants are based on Faugère's F5 Algorithm, whereas various optimizations are done. Besides providing different variants of implementing signature-based criteria to discard useless critical pairs, we have generalized the computations to work not only in an incremental way. For this we have chosen the induced Schreyer ordering on the signatures, which turns out to be the most efficient one for a wide class of examples we have tested. 
 
-See the [usage page](usage) for more information on how you can use the algorithms in Singular.
+See the [usage page](Usage) for more information on how you can use the algorithms in Singular.
 
 Note that this code is still experimental and thus not part of the official Singular releases up to now. Note that there are still some memory leaks we need to close. We are still in the process of optimizing code and fixing bugs, so feel free to send bug reports to ederc{{at}}mathematik{{dot}}uni-kl{{dot}}de.
 
