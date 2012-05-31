@@ -10,3 +10,9 @@ All in all you have access to 4 different variants of signature-based computatio
 3. A non-incremental variant of Faugère's F5 Algorithm using the induced Schreyer ordering on the signatures. This is available via `sba(i,0,0)`.
 
 4. A non-incremental (induced Schreyer ordering) variant of Arri's version of F5 is started by `sba(i,0,1)`.
+
+5. An incremental version of Galkin's signature-based algorithm ssg is called by `sba(i,1,2)` (implementation by Vasily Galkin). 
+**Note:** This variant is only available in the branch `ssg`.
+
+6. A non-incremental version of Galkin's signature-based algorithm using the induced Schreyer ordering on the signatures is available via `sba(i,1,3)` (implementation by Christian Eder based on the incremental implementation of Vasily Galkin). 
+**Note:** This variant is only available in the branch `ssg`.
