@@ -12,8 +12,8 @@ There is an experimental way to get a thread-safe Singular. Note that due to a n
 `./configure`<br>
 `make install`
 
-4. Next you clone the xalloc repository and make the corresponding files for exchanging omalloc:<br>
-`git clone https://ederc@github.com/ederc/xalloc.git <dir2>`<br>
+4. Next you clone the tsalloc repository and make the corresponding files for exchanging omalloc:<br>
+`git clone https://ederc@github.com/ederc/tsalloc.git <dir2>`<br>
 `cd <dir2>`<br>
 `make`
 
