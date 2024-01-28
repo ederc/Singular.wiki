@@ -10,7 +10,7 @@ Starting from Tuesday we will meet in room number 419, building 48.
 * Reimer Behrends (University of St Andrews)
 * Christian Eder (University of Kaiserslautern)
 * Max Horn (Braunschweig University)
-* Alexander Konovalov (University of St Andrews)
+* Olexandr Konovalov (University of St Andrews)
 * Martin Lee (University of Kaiserslautern)
 * Frank Lübeck (RWTH Aachen University)
 * Oleksandr Motsak (University of Kaiserslautern)
